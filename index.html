@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fasi Mohd | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    scroll-behavior:smooth;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    position:sticky;
+    top:0;
+    background:#111827;
+    box-shadow:0 3px 10px rgba(0,0,0,.5);
+    z-index:100;
+}
+
+nav h2{
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 10%;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero-text h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.hero-text h1 span{
+    color:#38bdf8;
+}
+
+.hero-text h2{
+    color:#94a3b8;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 30px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px #38bdf8;
+}
+
+.hero-image{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#38bdf8,#2563eb);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:120px;
+    font-weight:bold;
+    color:white;
+    box-shadow:0 0 30px #38bdf8;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:38px;
+    color:#38bdf8;
+    margin-bottom:50px;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-8px);
+    background:#2563eb;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px rgba(56,189,248,.5);
+}
+
+.card h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#cbd5e1;
+    line-height:1.7;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+    color:#94a3b8;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+padding-top:50px;
+}
+
+.hero-image{
+margin-bottom:40px;
+}
+
+.hero-text h1{
+font-size:42px;
+}
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:15px;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<h2>Portfolio</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="skills.html">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Hello, I'm <span>Your Name</span></h1>
+
+<h2>Final Year Computer Science Engineering Student</h2>
+
+<p>
+Passionate about Software Development, Data Structures & Algorithms,
+Python, Web Development and Problem Solving.
+Currently looking for Software Engineer and Internship opportunities.
+I enjoy building efficient applications and continuously learning new technologies.
+</p>
+
+<a href="#" class="btn">Download Resume</a>
+
+</div>
+
+<div class="hero-image">
+YN
+</div>
+
+</section>
+
+<section id="about" class="about">
+
+<h2 class="title">About Me</h2>
+
+<p>
+I am a final-year Computer Science Engineering student with strong knowledge
+of Python, C, Java, HTML, CSS, SQL, Data Structures and Algorithms.
+I enjoy solving coding problems on platforms like LeetCode and building
+real-world projects. My goal is to become a Software Engineer in a product-based company.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Python</div>
+
+<div class="skill">C Programming</div>
+
+<div class="skill">Java</div>
+
+<div class="skill">HTML5</div>
+
+<div class="skill">CSS3</div>
+
+<div class="skill">JavaScript</div>
+
+<div class="skill">SQL</div>
+
+<div class="skill">Data Structures</div>
+
+<div class="skill">Algorithms</div>
+
+<div class="skill">Git & GitHub</div>
+
+<div class="skill">Problem Solving</div>
+
+<div class="skill">Machine Learning</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Student Management System</h3>
+<p>
+Developed a Student Management System using Python and MySQL to manage student records, attendance and grades.
+</p>
+</div>
+
+<div class="card">
+<h3>Movie Recommendation System</h3>
+<p>
+Built an ML-based recommendation system using Python, Pandas and Scikit-Learn to recommend movies based on user preferences.
+</p>
+</div>
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>
+Designed a responsive personal portfolio using HTML and CSS showcasing projects, skills and achievements.
+</p>
+</div>
+
+<div class="card">
+<h3>Weather App</h3>
+<p>
+Created a weather application using HTML, CSS and JavaScript with API integration to display live weather updates.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<p>📧 yourname@gmail.com</p>
+
+<p>📱 +91 XXXXX XXXXX</p>
+
+<p>💼 LinkedIn: linkedin.com/in/yourname</p>
+
+<p>💻 GitHub: github.com/yourname</p>
+
+</section>
+
+<footer>
+
+© 2026 Your Name | All Rights Reserved
+
+</footer>
+
+</body>
+</html>
